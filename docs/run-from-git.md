@@ -13,7 +13,6 @@ As gPodder is written in Python, there is no need to compile anything or to inst
 * Git
 * Python 3.7+
 * Requests 2.24+
-* Python D-Bus bindings or `tools/fake-dbus-module/`
 * podcastparser
 * mygpoclient
 
@@ -62,9 +61,6 @@ First time setup:
     # Optional: Create desktop icon
     python3 tools/create-desktop-icon.py
 
-    # Windows and Mac: add the fake dbus module to the python path
-    export PYTHONPATH=./tools/fake-dbus-module/
-
     # To directly launch from command line
     bin/gpo                               # cli client
     bin/gpodder                           # gtk3 client
@@ -75,9 +71,6 @@ The next time you wish to run gPodder, do the following:
 
     # if using a virtual environment
     source ./.venv/bin/activate
-
-    # if on Windows or Mac
-    export PYTHONPATH=./tools/fake-dbus-module/
 
     ./bin/gpodder
 
